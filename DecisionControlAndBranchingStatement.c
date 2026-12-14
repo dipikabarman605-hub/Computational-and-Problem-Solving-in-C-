@@ -1,4 +1,4 @@
-// 1.Write a C program to check whether a given year is a leap year, and classify an input character as an uppercase letter,
+// 4.Write a C program to check whether a given year is a leap year, and classify an input character as an uppercase letter,
 // lowercase letter, digit, or special symbol. Check whether an alphabet is a
 // vowel or consonant; convert lowercase to uppercase.
 
@@ -53,7 +53,7 @@ int main(){
 }
 
 
-//2. Write a C program to find all possible roots (real and distinct, real and equal, or complex imaginary) of a quadratic
+//5. Write a C program to find all possible roots (real and distinct, real and equal, or complex imaginary) of a quadratic
 // equation ax2 + bx + c = 0. Handle linear case when a = 0;
 // print discriminant value explicitly.
 
@@ -84,7 +84,7 @@ int main(){
     }
 }
 
-// 3. Write a C program to calculate a monthly electricity bill based on unit consumption slabs plus a fixed meter
+// 6. Write a C program to calculate a monthly electricity bill based on unit consumption slabs plus a fixed meter
 // surcharge using an else-if ladder.
 // Student grade card; employee gross salary (HRA + DA); triangle validity & type check
   
@@ -161,7 +161,7 @@ int main(){
     return 0;
 }
 
-//3. Write a menu-driven C program using switch-case to perform addition, subtraction, multiplication, and division
+//7. Write a menu-driven C program using switch-case to perform addition, subtraction, multiplication, and division
 // (with zero-division validation) on two numbers.
 // Menu-driven area calculator (circle,rectangle, triangle); weekday name from number (1–7)
 
