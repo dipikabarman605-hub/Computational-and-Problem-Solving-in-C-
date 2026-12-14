@@ -84,7 +84,7 @@ int main(){
     }
 }
 
-//  Write a C program to calculate a monthly electricity bill based on unit consumption slabs plus a fixed meter
+// 3. Write a C program to calculate a monthly electricity bill based on unit consumption slabs plus a fixed meter
 // surcharge using an else-if ladder.
 // Student grade card; employee gross salary (HRA + DA); triangle validity & type check
   
